@@ -1,8 +1,8 @@
-version: 1.9.75
+version: 1.9.80
 files:
-  - url: https://github.com/nishwetbox/ifusion-desktop-releases/releases/download/release-channel-latest-v1.9.75/iFusion-Installer-Windows-64bit.exe
-    sha512: OWZ6mLQB5OajXqY6/8s7r6sBJinwY/BqHydpUp5Lk+vxqDe6Q0M58/Dl3NkNc9sMWSb87tVwHYw+ffgBiFSWrg==
-    size: 153389813
+  - url: https://github.com/nishwetbox/ifusion-desktop-releases/releases/download/release-channel-latest-v1.9.80/iFusion-Installer-Windows-64bit.exe
+    sha512: 3aSCR8oHIRn1ttDtOW7BlNJkUYvM8cKJKBonkWf+knFuMScgj2PIgVQETLlMiC1YkOUqCulWcI3Nn6nqzagP9g==
+    size: 171785878
 path: iFusion-Installer-Windows-64bit.exe
-sha512: OWZ6mLQB5OajXqY6/8s7r6sBJinwY/BqHydpUp5Lk+vxqDe6Q0M58/Dl3NkNc9sMWSb87tVwHYw+ffgBiFSWrg==
-releaseDate: '2026-11-03T18:14:55.826Z'
+sha512: 3aSCR8oHIRn1ttDtOW7BlNJkUYvM8cKJKBonkWf+knFuMScgj2PIgVQETLlMiC1YkOUqCulWcI3Nn6nqzagP9g==
+releaseDate: '2026-12-13T18:45:34.484Z'
