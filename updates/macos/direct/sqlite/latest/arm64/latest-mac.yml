@@ -1,11 +1,11 @@
-version: 1.9.75
+version: 1.9.79
 files:
-  - url: https://github.com/nishwetbox/ifusion-desktop-releases/releases/download/release-channel-latest-v1.9.75/iFusion-Installer-Apple-Silicon.zip
-    sha512: S2cYZ3Cvt9HNS1vRrl8wXOFXWrANH4F8aAQITMYEknsQs5NLebt25OWEuQTVROw7Kq2t4jGSXp6MWD4XvJs2JQ==
-    size: 170309991
-  - url: https://github.com/nishwetbox/ifusion-desktop-releases/releases/download/release-channel-latest-v1.9.75/iFusion-Installer-Apple-Silicon.dmg
-    sha512: JQX4UfsG0ASq4mPCjM1U6/rKYYnaUs3xwLxjGWC2LKeob2YDaoHAmDVvKiFhetcm1Y8C8aPPBJvmFtbxQX/Dhg==
-    size: 169115892
+  - url: https://github.com/nishwetbox/ifusion-desktop-releases/releases/download/release-channel-latest-v1.9.79/iFusion-Installer-Apple-Silicon.zip
+    sha512: 0ribC2NyIrcrjMgkjLB7ZS4qyOvD882b/HLAorclooaSsJa5c/xO5/fcnG3bYGZh+I5/q+47VvbEiI5lL+TsQg==
+    size: 182879962
+  - url: https://github.com/nishwetbox/ifusion-desktop-releases/releases/download/release-channel-latest-v1.9.79/iFusion-Installer-Apple-Silicon.dmg
+    sha512: uehDcxo3UovAHsBWADkgP8T5KqrPe4VmFfEq9M/xrsn5zf3StoZ1JWif1+ufEFeJMGqjGq4fNIohQ23yDSzQow==
+    size: 179626960
 path: iFusion-Installer-Apple-Silicon.zip
-sha512: S2cYZ3Cvt9HNS1vRrl8wXOFXWrANH4F8aAQITMYEknsQs5NLebt25OWEuQTVROw7Kq2t4jGSXp6MWD4XvJs2JQ==
-releaseDate: '2026-11-03T18:10:05.938Z'
+sha512: 0ribC2NyIrcrjMgkjLB7ZS4qyOvD882b/HLAorclooaSsJa5c/xO5/fcnG3bYGZh+I5/q+47VvbEiI5lL+TsQg==
+releaseDate: '2026-12-13T18:12:38.895Z'
